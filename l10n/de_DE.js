@@ -148,7 +148,7 @@ OC.L10N.register(
     "Dominica" : "Dominica",
     "Dominican Republic" : "Dominikanische Republik",
     "Algeria" : "Algerien",
-    "Ecuador" : "Ekuador",
+    "Ecuador" : "Ecuador",
     "Estonia" : "Estland",
     "Egypt" : "Ägypten",
     "Western Sahara" : "Westsahara",
