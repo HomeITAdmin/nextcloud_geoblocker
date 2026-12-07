@@ -62,7 +62,7 @@ OC.L10N.register(
     "Choose the service you want to use to determine the country from the IP Address:" : "Wählen Sie den Dienst, mit dem Sie das Land aus der IP-Adresse ermitteln möchten:",
     "Status of the chosen service: " : "Status des ausgewählten Dienstes: ",
     "Date of the database: " : "Datum der Datenbank:",
-    "Configuration of the chosen service: " : "Einrichtung des ausgewählten Dienstes:",
+    "Configuration of the chosen service: " : "Konfiguration des ausgewählten Dienstes:",
     "Location of the database (full path including the file name):" : "Speicherort der Datenbank (vollständiger Pfad einschließlich des Dateinamens):",
     "Update Database" : "Datenbank aktualisieren",
     "Country Selection" : "Länderauswahl",
