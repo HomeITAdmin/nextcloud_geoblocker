@@ -328,7 +328,7 @@ class RIRData implements ILocalizationService, IDatabaseDate, IDatabaseUpdate {
 					}
 				} catch (Exception $e) {
 					$this->setDBToErrorStatus(
-							$this->l->t('Exception caught during Update for region "%s": %s', [$rir_name, $e->getMessage()]), $dbOKOnError);
+							$this->l->t('Exception caught during Update for region "%1$s": %2$s', [$rir_name, $e->getMessage()]), $dbOKOnError);
 					return false;
 				} finally {
 					fclose($rir_data_handle);
