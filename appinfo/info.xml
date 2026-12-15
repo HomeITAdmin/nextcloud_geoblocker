@@ -13,7 +13,7 @@ Determination of the country from IP address is only as good as the chosen servi
 Countries can be specified using allowlisting or blocklisting.
 
 Currently available localization services are:
-- Geoiplookup (local programm on the host)
+- Geoiplookup (local program on the host)
 - MaxMind GeoLite2 (local database accessed via PHP API)
 - Data from Regional Internet Registries (Nextcloud SQL database build up with data downloaded from the RIRs FTP servers)
 
