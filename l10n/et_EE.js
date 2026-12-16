@@ -35,7 +35,6 @@ OC.L10N.register(
     "No valid entries could be read for region \"%s\". Maybe the RIR has changed the file format." : "„%s“ piirkonna kohta polnud võimalik tuvastada ühtegi korralikku kirjet. Võib-olla on RIR muutnud andmevormingut?",
     "Not the right number of entries read for IPv4 in region \"%s\". Should have been %d but was %d." : "„%s“ piirkonna kohta sai tuvastatud vale arv IPv4 kirjeid. Eeldasime %d, aga tegelikult oli %d.",
     "Not the right number of entries read for IPv6 in region \"%s\". Should have been %d but was %d." : "„%s“ piirkonna kohta sai tuvastatud vale arv IPv6 kirjeid. Eeldasime %d, aga tegelikult oli %d.",
-    "Exception caught during Update for region \"%s\": %s" : "„%s“ piirkonna andmete uuendamisel tekkis viga: %s",
     "Invalid file handle for region \"%s\". Probably the internet connection got lost during the update." : "„%s“ piirkonna vigane tunnus. Ilmselt katkes uuendamise ajal internetiühendus.",
     "\"allow_url_fopen\" needs to be allowed in php.ini." : "Toimimiseks peab php.ini failis olema lubatud „allow_url_fopen“.",
     "Internet connection needs to be available." : "Internetiühendus peab töötama.",

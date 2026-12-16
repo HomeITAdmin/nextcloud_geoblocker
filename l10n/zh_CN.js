@@ -37,7 +37,6 @@ OC.L10N.register(
     "No valid entries could be read for region \"%s\". Maybe the RIR has changed the file format." : "无法读取区域 \"%s\" 的有效条目。也许 RIR 已经改变了文件格式。",
     "Not the right number of entries read for IPv4 in region \"%s\". Should have been %d but was %d." : "区域 \"%s\" 已读 IPv4 条目数不正确。应为 %d，但显示的是 %d",
     "Not the right number of entries read for IPv6 in region \"%s\". Should have been %d but was %d." : "区域 “%s” 已读 IPv6 条目数不正确。应为 %d，但显示的是 %d",
-    "Exception caught during Update for region \"%s\": %s" : "更新区域 \"%s\" 时出现异常：%s",
     "Invalid file handle for region \"%s\". Probably the internet connection got lost during the update." : "区域 \"%s\" 的无效文件句柄。可能在升级期间丢失了互联网连接",
     "\"allow_url_fopen\" needs to be allowed in php.ini." : "\"allow_url_fopen\" 需要在 php.ini 中被允许。",
     "Internet connection needs to be available." : "需要可用的网络连接。",
